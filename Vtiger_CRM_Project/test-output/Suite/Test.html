@@ -1,0 +1,316 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>22/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jul 20 20:26:22 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>363 seconds (363830 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='types_of_execution.OpportunitiesTest.createOpportunities()'><b>createOpportunities</b><br>Test class: types_of_execution.OpportunitiesTest<br/>
+<a href="#Output-1989891450" onClick='toggleBox("Output-1989891450", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1989891450" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1989891450">
+Opportunities created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>88</td>
+<td>types_of_execution.OpportunitiesTest@6b81ce95</td></tr>
+<tr>
+<td title='types_of_execution.ContactsTest.deleteContacts()'><b>deleteContacts</b><br>Test class: types_of_execution.ContactsTest</td>
+<td></td>
+<td>0</td>
+<td>types_of_execution.ContactsTest@37afeb11</td></tr>
+<tr>
+<td title='types_of_execution.TroubleTicketsTests.deleteTroubleTickets()'><b>deleteTroubleTickets</b><br>Test class: types_of_execution.TroubleTicketsTests<br/>
+<a href="#Output-1291970848" onClick='toggleBox("Output-1291970848", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1291970848" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1291970848">
+Tickets deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>11</td>
+<td>types_of_execution.TroubleTicketsTests@52bf72b5</td></tr>
+<tr>
+<td title='types_of_execution.LeadTest.createLead()'><b>createLead</b><br>Test class: types_of_execution.LeadTest<br/>
+<a href="#Output-214349092" onClick='toggleBox("Output-214349092", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-214349092" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-214349092">
+Leads created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>87</td>
+<td>types_of_execution.LeadTest@2a798d51</td></tr>
+<tr>
+<td title='types_of_execution.LeadTest.deleteLead()'><b>deleteLead</b><br>Test class: types_of_execution.LeadTest<br/>
+<a href="#Output-734591884" onClick='toggleBox("Output-734591884", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-734591884" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-734591884">
+Leads deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>30</td>
+<td>types_of_execution.LeadTest@2a798d51</td></tr>
+<tr>
+<td title='types_of_execution.OpportunitiesTest.modifyOpportunities()'><b>modifyOpportunities</b><br>Test class: types_of_execution.OpportunitiesTest<br/>
+<a href="#Output-1504024448" onClick='toggleBox("Output-1504024448", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1504024448" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1504024448">
+Opportunities edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>54</td>
+<td>types_of_execution.OpportunitiesTest@6b81ce95</td></tr>
+<tr>
+<td title='types_of_execution.ContactsTest.modifyContacts()'><b>modifyContacts</b><br>Test class: types_of_execution.ContactsTest</td>
+<td></td>
+<td>0</td>
+<td>types_of_execution.ContactsTest@37afeb11</td></tr>
+<tr>
+<td title='types_of_execution.OpportunitiesTest.deleteOpportunities()'><b>deleteOpportunities</b><br>Test class: types_of_execution.OpportunitiesTest<br/>
+<a href="#Output-613806749" onClick='toggleBox("Output-613806749", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-613806749" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-613806749">
+Opportunities deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>50</td>
+<td>types_of_execution.OpportunitiesTest@6b81ce95</td></tr>
+<tr>
+<td title='types_of_execution.TroubleTicketsTests.modifyTroubleTickets()'><b>modifyTroubleTickets</b><br>Test class: types_of_execution.TroubleTicketsTests<br/>
+<a href="#Output-1041937458" onClick='toggleBox("Output-1041937458", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1041937458" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1041937458">
+Tickets Edited successfully<br/>
+</div>
+</td>
+<td></td>
+<td>21</td>
+<td>types_of_execution.TroubleTicketsTests@52bf72b5</td></tr>
+<tr>
+<td title='types_of_execution.DocumentsTest.modifyDocuments()'><b>modifyDocuments</b><br>Test class: types_of_execution.DocumentsTest<br/>
+<a href="#Output-445296326" onClick='toggleBox("Output-445296326", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-445296326" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-445296326">
+Documents edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>41</td>
+<td>types_of_execution.DocumentsTest@6d763516</td></tr>
+<tr>
+<td title='types_of_execution.ContactsTest.createContacts()'><b>createContacts</b><br>Test class: types_of_execution.ContactsTest</td>
+<td></td>
+<td>0</td>
+<td>types_of_execution.ContactsTest@37afeb11</td></tr>
+<tr>
+<td title='types_of_execution.OrganizationTest.deleteOrganization()'><b>deleteOrganization</b><br>Test class: types_of_execution.OrganizationTest<br/>
+<a href="#Output-221745351" onClick='toggleBox("Output-221745351", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-221745351" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-221745351">
+Organization deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>36</td>
+<td>types_of_execution.OrganizationTest@6572421</td></tr>
+<tr>
+<td title='types_of_execution.ProductsTest.createProducts()'><b>createProducts</b><br>Test class: types_of_execution.ProductsTest<br/>
+<a href="#Output-1039714312" onClick='toggleBox("Output-1039714312", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1039714312" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1039714312">
+Products created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>30</td>
+<td>types_of_execution.ProductsTest@1aa7ecca</td></tr>
+<tr>
+<td title='types_of_execution.DocumentsTest.createDocuments()'><b>createDocuments</b><br>Test class: types_of_execution.DocumentsTest<br/>
+<a href="#Output-1652806098" onClick='toggleBox("Output-1652806098", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1652806098" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1652806098">
+Documents created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>61</td>
+<td>types_of_execution.DocumentsTest@6d763516</td></tr>
+<tr>
+<td title='types_of_execution.OrganizationTest.modifyOrganization()'><b>modifyOrganization</b><br>Test class: types_of_execution.OrganizationTest<br/>
+<a href="#Output-2119703084" onClick='toggleBox("Output-2119703084", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2119703084" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2119703084">
+Organization edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>39</td>
+<td>types_of_execution.OrganizationTest@6572421</td></tr>
+<tr>
+<td title='types_of_execution.TroubleTicketsTests.createTroubleTickets()'><b>createTroubleTickets</b><br>Test class: types_of_execution.TroubleTicketsTests<br/>
+<a href="#Output-2072653182" onClick='toggleBox("Output-2072653182", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2072653182" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2072653182">
+Tickets created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>24</td>
+<td>types_of_execution.TroubleTicketsTests@52bf72b5</td></tr>
+<tr>
+<td title='types_of_execution.ProductsTest.deleteProducts()'><b>deleteProducts</b><br>Test class: types_of_execution.ProductsTest<br/>
+<a href="#Output-473227052" onClick='toggleBox("Output-473227052", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-473227052" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-473227052">
+Products deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>17</td>
+<td>types_of_execution.ProductsTest@1aa7ecca</td></tr>
+<tr>
+<td title='types_of_execution.OrganizationTest.createOrganization()'><b>createOrganization</b><br>Test class: types_of_execution.OrganizationTest<br/>
+<a href="#Output-1553465793" onClick='toggleBox("Output-1553465793", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1553465793" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1553465793">
+Organization created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>70</td>
+<td>types_of_execution.OrganizationTest@6572421</td></tr>
+<tr>
+<td title='types_of_execution.DocumentsTest.deleteOrganization()'><b>deleteOrganization</b><br>Test class: types_of_execution.DocumentsTest<br/>
+<a href="#Output-1456761806" onClick='toggleBox("Output-1456761806", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1456761806" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1456761806">
+Documents deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>40</td>
+<td>types_of_execution.DocumentsTest@6d763516</td></tr>
+<tr>
+<td title='types_of_execution.LeadTest.modifyLead()'><b>modifyLead</b><br>Test class: types_of_execution.LeadTest<br/>
+<a href="#Output-240188043" onClick='toggleBox("Output-240188043", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-240188043" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-240188043">
+Leads Edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>38</td>
+<td>types_of_execution.LeadTest@2a798d51</td></tr>
+<tr>
+<td title='types_of_execution.ProductsTest.modifyProducts()'><b>modifyProducts</b><br>Test class: types_of_execution.ProductsTest<br/>
+<a href="#Output-1946085795" onClick='toggleBox("Output-1946085795", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1946085795" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1946085795">
+Products edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>27</td>
+<td>types_of_execution.ProductsTest@1aa7ecca</td></tr>
+<tr>
+<td title='types_of_execution.CalendarTest.createOrganization()'><b>createOrganization</b><br>Test class: types_of_execution.CalendarTest</td>
+<td></td>
+<td>52</td>
+<td>types_of_execution.CalendarTest@515aebb0</td></tr>
+</table><p>
+</body>
+</html>

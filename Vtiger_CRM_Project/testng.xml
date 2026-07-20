@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Smoke_Suite">
+  <test thread-count="5" parallel="tests" name="Test">
+    <packages>
+      <package name="OpportunitiestTests"/>
+      <package name="TroubleTicketsTests"/>
+      <package name="CalendarTests"/>
+      <package name="LeadTests"/>
+      <package name="DocumentsTests"/>
+      <package name="OrganizationTests"/>
+      <package name="ContactsTests"/>
+      <package name="ProductsTests"/>
+    </packages>
+  </test> <!-- Test -->
+</suite> <!-- Smoke_Suite -->

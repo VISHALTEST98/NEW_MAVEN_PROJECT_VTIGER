@@ -1,0 +1,500 @@
+<html>
+<head>
+<title>TestNG:  Smoke</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Smoke</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>21/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Tue Jul 07 01:04:47 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>753 seconds (753938 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='DocumentsTests.DocumentsTest.logoutVtiger()'><b>logoutVtiger</b><br>Test class: DocumentsTests.DocumentsTest</td>
+<td><div><pre>org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Are You Sure You want to Delete?}
+  (Session info: chrome=149.0.7827.201): Are You Sure You want to Delete?
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [517140ae566c4899161053fa2f2dec11, findElement {using=xpath, value=//img[@src=&apos;themes/softed/images/user.PNG&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64489}, goog:processID: 5132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64489/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 517140ae566c4899161053fa2f2dec11
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:140)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+	at Base_Utility.BaseClass1.logoutVtiger(BaseClass1.java:47)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 20 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace345667771", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace345667771'><pre>org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Are You Sure You want to Delete?}
+  (Session info: chrome=149.0.7827.201): Are You Sure You want to Delete?
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [517140ae566c4899161053fa2f2dec11, findElement {using=xpath, value=//img[@src=&apos;themes/softed/images/user.PNG&apos;]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64489}, goog:processID: 5132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64489/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 517140ae566c4899161053fa2f2dec11
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:140)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+	at Base_Utility.BaseClass1.logoutVtiger(BaseClass1.java:47)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:846)
+	at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:815)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:791)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>0</td>
+<td>DocumentsTests.DocumentsTest@7ec7ffd3</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-skipped'>
+<tr><td colspan='4' align='center'><b>SKIPPED CONFIGURATIONS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='DocumentsTests.DocumentsTest.closeBrowser()'><b>closeBrowser</b><br>Test class: DocumentsTests.DocumentsTest</td>
+<td></td>
+<td>0</td>
+<td>DocumentsTests.DocumentsTest@7ec7ffd3</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='DocumentsTests.DocumentsTest.deleteOrganization()'><b>deleteOrganization</b><br>Test class: DocumentsTests.DocumentsTest</td>
+<td><div><pre>org.openqa.selenium.NoAlertPresentException: no such alert
+  (Session info: chrome=149.0.7827.201)
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [517140ae566c4899161053fa2f2dec11, getAlertText {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64489}, goog:processID: 5132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64489/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 517140ae566c4899161053fa2f2dec11
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:678)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:682)
+	at org.openqa.selenium.remote.RemoteWebDriver$RemoteTargetLocator.alert(RemoteWebDriver.java:1283)
+	at DocumentsTests.DocumentsTest.deleteOrganization(DocumentsTest.java:74)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+... Removed 15 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1915422516", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1915422516'><pre>org.openqa.selenium.NoAlertPresentException: no such alert
+  (Session info: chrome=149.0.7827.201)
+Build info: version: &apos;4.40.0&apos;, revision: &apos;b3333f1&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;25.0.1&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [517140ae566c4899161053fa2f2dec11, getAlertText {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.201, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:64489}, goog:processID: 5132, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:64489/devtoo..., se:cdpVersion: 149.0.7827.201, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 517140ae566c4899161053fa2f2dec11
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:169)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:142)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:678)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:682)
+	at org.openqa.selenium.remote.RemoteWebDriver$RemoteTargetLocator.alert(RemoteWebDriver.java:1283)
+	at DocumentsTests.DocumentsTest.deleteOrganization(DocumentsTest.java:74)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+</pre></div></td>
+<td>15</td>
+<td>DocumentsTests.DocumentsTest@7ec7ffd3</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='LeadTests.LeadTest.createLead()'><b>createLead</b><br>Test class: LeadTests.LeadTest<br/>
+<a href="#Output-309749495" onClick='toggleBox("Output-309749495", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-309749495" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-309749495">
+Leads created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>30</td>
+<td>LeadTests.LeadTest@294425a7</td></tr>
+<tr>
+<td title='DocumentsTests.DocumentsTest.modifyDocuments()'><b>modifyDocuments</b><br>Test class: DocumentsTests.DocumentsTest<br/>
+<a href="#Output-1424691720" onClick='toggleBox("Output-1424691720", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1424691720" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1424691720">
+Documents edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>32</td>
+<td>DocumentsTests.DocumentsTest@7ec7ffd3</td></tr>
+<tr>
+<td title='DocumentsTests.DocumentsTest.createDocuments()'><b>createDocuments</b><br>Test class: DocumentsTests.DocumentsTest<br/>
+<a href="#Output-622741882" onClick='toggleBox("Output-622741882", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-622741882" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-622741882">
+Documents created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>24</td>
+<td>DocumentsTests.DocumentsTest@7ec7ffd3</td></tr>
+<tr>
+<td title='OrganizationTests.OrganizationTest.createOrganization()'><b>createOrganization</b><br>Test class: OrganizationTests.OrganizationTest<br/>
+<a href="#Output-922873733" onClick='toggleBox("Output-922873733", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-922873733" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-922873733">
+Organization created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>23</td>
+<td>OrganizationTests.OrganizationTest@6572421</td></tr>
+<tr>
+<td title='ContactsTests.ContactsTest.createContacts()'><b>createContacts</b><br>Test class: ContactsTests.ContactsTest<br/>
+<a href="#Output-452215665" onClick='toggleBox("Output-452215665", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-452215665" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-452215665">
+Contacts created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>34</td>
+<td>ContactsTests.ContactsTest@2a798d51</td></tr>
+<tr>
+<td title='OpportunitiestTests.OpportunitiesTest.deleteOpportunities()'><b>deleteOpportunities</b><br>Test class: OpportunitiestTests.OpportunitiesTest<br/>
+<a href="#Output-727785414" onClick='toggleBox("Output-727785414", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-727785414" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-727785414">
+Opportunities deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>13</td>
+<td>OpportunitiestTests.OpportunitiesTest@59309333</td></tr>
+<tr>
+<td title='OpportunitiestTests.OpportunitiesTest.modifyOpportunities()'><b>modifyOpportunities</b><br>Test class: OpportunitiestTests.OpportunitiesTest<br/>
+<a href="#Output-188578453" onClick='toggleBox("Output-188578453", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-188578453" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-188578453">
+Opportunities edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>23</td>
+<td>OpportunitiestTests.OpportunitiesTest@59309333</td></tr>
+<tr>
+<td title='LeadTests.LeadTest.deleteLead()'><b>deleteLead</b><br>Test class: LeadTests.LeadTest<br/>
+<a href="#Output-827309511" onClick='toggleBox("Output-827309511", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-827309511" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-827309511">
+Leads deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>19</td>
+<td>LeadTests.LeadTest@294425a7</td></tr>
+<tr>
+<td title='OrganizationTests.OrganizationTest.deleteOrganization()'><b>deleteOrganization</b><br>Test class: OrganizationTests.OrganizationTest<br/>
+<a href="#Output-76807706" onClick='toggleBox("Output-76807706", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-76807706" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-76807706">
+Organization deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>12</td>
+<td>OrganizationTests.OrganizationTest@6572421</td></tr>
+<tr>
+<td title='CalendarTests.CalendarTest.createOrganization()'><b>createOrganization</b><br>Test class: CalendarTests.CalendarTest</td>
+<td></td>
+<td>23</td>
+<td>CalendarTests.CalendarTest@6b81ce95</td></tr>
+<tr>
+<td title='ProductsTests.ProductsTest.deleteProducts()'><b>deleteProducts</b><br>Test class: ProductsTests.ProductsTest<br/>
+<a href="#Output-2108001550" onClick='toggleBox("Output-2108001550", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2108001550" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2108001550">
+Products deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>18</td>
+<td>ProductsTests.ProductsTest@5876a9af</td></tr>
+<tr>
+<td title='OpportunitiestTests.OpportunitiesTest.createOpportunities()'><b>createOpportunities</b><br>Test class: OpportunitiestTests.OpportunitiesTest<br/>
+<a href="#Output-1336563738" onClick='toggleBox("Output-1336563738", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1336563738" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1336563738">
+Opportunities created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>32</td>
+<td>OpportunitiestTests.OpportunitiesTest@59309333</td></tr>
+<tr>
+<td title='ProductsTests.ProductsTest.createProducts()'><b>createProducts</b><br>Test class: ProductsTests.ProductsTest<br/>
+<a href="#Output-278746095" onClick='toggleBox("Output-278746095", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-278746095" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-278746095">
+Products created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>33</td>
+<td>ProductsTests.ProductsTest@5876a9af</td></tr>
+<tr>
+<td title='TroubleTicketsTests.TroubleTicketsTests.createTroubleTickets()'><b>createTroubleTickets</b><br>Test class: TroubleTicketsTests.TroubleTicketsTests<br/>
+<a href="#Output-233380127" onClick='toggleBox("Output-233380127", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-233380127" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-233380127">
+Tickets created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>25</td>
+<td>TroubleTicketsTests.TroubleTicketsTests@5b239d7d</td></tr>
+<tr>
+<td title='ContactsTests.ContactsTest.deleteContacts()'><b>deleteContacts</b><br>Test class: ContactsTests.ContactsTest<br/>
+<a href="#Output-73953982" onClick='toggleBox("Output-73953982", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-73953982" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-73953982">
+Contacts delete successfully<br/>
+</div>
+</td>
+<td></td>
+<td>17</td>
+<td>ContactsTests.ContactsTest@2a798d51</td></tr>
+<tr>
+<td title='LeadTests.LeadTest.modifyLead()'><b>modifyLead</b><br>Test class: LeadTests.LeadTest<br/>
+<a href="#Output-265571555" onClick='toggleBox("Output-265571555", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-265571555" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-265571555">
+Leads Edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>15</td>
+<td>LeadTests.LeadTest@294425a7</td></tr>
+<tr>
+<td title='TroubleTicketsTests.TroubleTicketsTests.modifyTroubleTickets()'><b>modifyTroubleTickets</b><br>Test class: TroubleTicketsTests.TroubleTicketsTests<br/>
+<a href="#Output-394567356" onClick='toggleBox("Output-394567356", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-394567356" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-394567356">
+Tickets Edited successfully<br/>
+</div>
+</td>
+<td></td>
+<td>29</td>
+<td>TroubleTicketsTests.TroubleTicketsTests@5b239d7d</td></tr>
+<tr>
+<td title='TroubleTicketsTests.TroubleTicketsTests.deleteTroubleTickets()'><b>deleteTroubleTickets</b><br>Test class: TroubleTicketsTests.TroubleTicketsTests<br/>
+<a href="#Output-733996903" onClick='toggleBox("Output-733996903", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-733996903" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-733996903">
+Tickets deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>12</td>
+<td>TroubleTicketsTests.TroubleTicketsTests@5b239d7d</td></tr>
+<tr>
+<td title='OrganizationTests.OrganizationTest.modifyOrganization()'><b>modifyOrganization</b><br>Test class: OrganizationTests.OrganizationTest<br/>
+<a href="#Output-1666088628" onClick='toggleBox("Output-1666088628", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1666088628" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1666088628">
+Organization edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>21</td>
+<td>OrganizationTests.OrganizationTest@6572421</td></tr>
+<tr>
+<td title='ProductsTests.ProductsTest.modifyProducts()'><b>modifyProducts</b><br>Test class: ProductsTests.ProductsTest<br/>
+<a href="#Output-361598870" onClick='toggleBox("Output-361598870", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-361598870" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-361598870">
+Products edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>21</td>
+<td>ProductsTests.ProductsTest@5876a9af</td></tr>
+<tr>
+<td title='ContactsTests.ContactsTest.modifyContacts()'><b>modifyContacts</b><br>Test class: ContactsTests.ContactsTest<br/>
+<a href="#Output-837963564" onClick='toggleBox("Output-837963564", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-837963564" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-837963564">
+Contacts edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>26</td>
+<td>ContactsTests.ContactsTest@2a798d51</td></tr>
+</table><p>
+</body>
+</html>

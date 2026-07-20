@@ -1,0 +1,756 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="22" passed="20" failed="0" skipped="2">
+  <reporter-output>
+    <line>
+      <![CDATA[Documents created successfully]]>
+    </line>
+    <line>
+      <![CDATA[Leads created successfully]]>
+    </line>
+    <line>
+      <![CDATA[Opportunities created successfully]]>
+    </line>
+    <line>
+      <![CDATA[Organization created successfully]]>
+    </line>
+    <line>
+      <![CDATA[Products created successfully]]>
+    </line>
+    <line>
+      <![CDATA[Tickets created successfully]]>
+    </line>
+    <line>
+      <![CDATA[Documents edit successfully]]>
+    </line>
+    <line>
+      <![CDATA[Leads Edit successfully]]>
+    </line>
+    <line>
+      <![CDATA[Opportunities edit successfully]]>
+    </line>
+    <line>
+      <![CDATA[Products edit successfully]]>
+    </line>
+    <line>
+      <![CDATA[Tickets Edited successfully]]>
+    </line>
+    <line>
+      <![CDATA[Leads deleted successfully]]>
+    </line>
+    <line>
+      <![CDATA[Opportunities deleted successfully]]>
+    </line>
+    <line>
+      <![CDATA[Documents deleted successfully]]>
+    </line>
+    <line>
+      <![CDATA[Products deleted successfully]]>
+    </line>
+    <line>
+      <![CDATA[Tickets deleted successfully]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-07-20T21:39:34 IST" name="CrossBrowserSuite" finished-at="2026-07-20T21:47:09 IST" duration-ms="455008">
+    <groups>
+      <group name="regression">
+        <method signature="ContactsTest.deleteContacts()[pri:3, instance:types_of_execution.ContactsTest@6c64cb25]" name="deleteContacts" class="types_of_execution.ContactsTest"/>
+        <method signature="DocumentsTest.deleteOrganization()[pri:3, instance:types_of_execution.DocumentsTest@dd8ba08]" name="deleteOrganization" class="types_of_execution.DocumentsTest"/>
+        <method signature="LeadTest.deleteLead()[pri:3, instance:types_of_execution.LeadTest@515aebb0]" name="deleteLead" class="types_of_execution.LeadTest"/>
+        <method signature="OpportunitiesTest.deleteOpportunities()[pri:3, instance:types_of_execution.OpportunitiesTest@37afeb11]" name="deleteOpportunities" class="types_of_execution.OpportunitiesTest"/>
+        <method signature="OrganizationTest.deleteOrganization()[pri:3, instance:types_of_execution.OrganizationTest@52bf72b5]" name="deleteOrganization" class="types_of_execution.OrganizationTest"/>
+        <method signature="ProductsTest.deleteProducts()[pri:3, instance:types_of_execution.ProductsTest@5b239d7d]" name="deleteProducts" class="types_of_execution.ProductsTest"/>
+        <method signature="TroubleTicketsTests.deleteTroubleTickets()[pri:3, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" name="deleteTroubleTickets" class="types_of_execution.TroubleTicketsTests"/>
+        <method signature="ContactsTest.deleteContacts()[pri:3, instance:types_of_execution.ContactsTest@7c7b252e]" name="deleteContacts" class="types_of_execution.ContactsTest"/>
+        <method signature="DocumentsTest.deleteOrganization()[pri:3, instance:types_of_execution.DocumentsTest@128d2484]" name="deleteOrganization" class="types_of_execution.DocumentsTest"/>
+        <method signature="LeadTest.deleteLead()[pri:3, instance:types_of_execution.LeadTest@459e9125]" name="deleteLead" class="types_of_execution.LeadTest"/>
+        <method signature="OpportunitiesTest.deleteOpportunities()[pri:3, instance:types_of_execution.OpportunitiesTest@6f1de4c7]" name="deleteOpportunities" class="types_of_execution.OpportunitiesTest"/>
+        <method signature="OrganizationTest.deleteOrganization()[pri:3, instance:types_of_execution.OrganizationTest@5c6648b0]" name="deleteOrganization" class="types_of_execution.OrganizationTest"/>
+        <method signature="ProductsTest.deleteProducts()[pri:3, instance:types_of_execution.ProductsTest@2a4fb17b]" name="deleteProducts" class="types_of_execution.ProductsTest"/>
+        <method signature="TroubleTicketsTests.deleteTroubleTickets()[pri:3, instance:types_of_execution.TroubleTicketsTests@7cc0cdad]" name="deleteTroubleTickets" class="types_of_execution.TroubleTicketsTests"/>
+        <method signature="ContactsTest.deleteContacts()[pri:3, instance:types_of_execution.ContactsTest@47eaca72]" name="deleteContacts" class="types_of_execution.ContactsTest"/>
+        <method signature="DocumentsTest.deleteOrganization()[pri:3, instance:types_of_execution.DocumentsTest@a1153bc]" name="deleteOrganization" class="types_of_execution.DocumentsTest"/>
+        <method signature="LeadTest.deleteLead()[pri:3, instance:types_of_execution.LeadTest@7b2bbc3]" name="deleteLead" class="types_of_execution.LeadTest"/>
+        <method signature="OpportunitiesTest.deleteOpportunities()[pri:3, instance:types_of_execution.OpportunitiesTest@48f2bd5b]" name="deleteOpportunities" class="types_of_execution.OpportunitiesTest"/>
+        <method signature="OrganizationTest.deleteOrganization()[pri:3, instance:types_of_execution.OrganizationTest@692f203f]" name="deleteOrganization" class="types_of_execution.OrganizationTest"/>
+        <method signature="ProductsTest.deleteProducts()[pri:3, instance:types_of_execution.ProductsTest@4c583ecf]" name="deleteProducts" class="types_of_execution.ProductsTest"/>
+        <method signature="TroubleTicketsTests.deleteTroubleTickets()[pri:3, instance:types_of_execution.TroubleTicketsTests@1aafa419]" name="deleteTroubleTickets" class="types_of_execution.TroubleTicketsTests"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="CalendarTest.createOrganization()[pri:1, instance:types_of_execution.CalendarTest@6ae5aa72]" name="createOrganization" class="types_of_execution.CalendarTest"/>
+        <method signature="ContactsTest.createContacts()[pri:1, instance:types_of_execution.ContactsTest@6c64cb25]" name="createContacts" class="types_of_execution.ContactsTest"/>
+        <method signature="DocumentsTest.createDocuments()[pri:1, instance:types_of_execution.DocumentsTest@dd8ba08]" name="createDocuments" class="types_of_execution.DocumentsTest"/>
+        <method signature="LeadTest.createLead()[pri:1, instance:types_of_execution.LeadTest@515aebb0]" name="createLead" class="types_of_execution.LeadTest"/>
+        <method signature="OpportunitiesTest.createOpportunities()[pri:1, instance:types_of_execution.OpportunitiesTest@37afeb11]" name="createOpportunities" class="types_of_execution.OpportunitiesTest"/>
+        <method signature="OrganizationTest.createOrganization()[pri:1, instance:types_of_execution.OrganizationTest@52bf72b5]" name="createOrganization" class="types_of_execution.OrganizationTest"/>
+        <method signature="ProductsTest.createProducts()[pri:1, instance:types_of_execution.ProductsTest@5b239d7d]" name="createProducts" class="types_of_execution.ProductsTest"/>
+        <method signature="TroubleTicketsTests.createTroubleTickets()[pri:1, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" name="createTroubleTickets" class="types_of_execution.TroubleTicketsTests"/>
+        <method signature="CalendarTest.createOrganization()[pri:1, instance:types_of_execution.CalendarTest@4d5d943d]" name="createOrganization" class="types_of_execution.CalendarTest"/>
+        <method signature="ContactsTest.createContacts()[pri:1, instance:types_of_execution.ContactsTest@7c7b252e]" name="createContacts" class="types_of_execution.ContactsTest"/>
+        <method signature="DocumentsTest.createDocuments()[pri:1, instance:types_of_execution.DocumentsTest@128d2484]" name="createDocuments" class="types_of_execution.DocumentsTest"/>
+        <method signature="LeadTest.createLead()[pri:1, instance:types_of_execution.LeadTest@459e9125]" name="createLead" class="types_of_execution.LeadTest"/>
+        <method signature="OpportunitiesTest.createOpportunities()[pri:1, instance:types_of_execution.OpportunitiesTest@6f1de4c7]" name="createOpportunities" class="types_of_execution.OpportunitiesTest"/>
+        <method signature="OrganizationTest.createOrganization()[pri:1, instance:types_of_execution.OrganizationTest@5c6648b0]" name="createOrganization" class="types_of_execution.OrganizationTest"/>
+        <method signature="ProductsTest.createProducts()[pri:1, instance:types_of_execution.ProductsTest@2a4fb17b]" name="createProducts" class="types_of_execution.ProductsTest"/>
+        <method signature="TroubleTicketsTests.createTroubleTickets()[pri:1, instance:types_of_execution.TroubleTicketsTests@7cc0cdad]" name="createTroubleTickets" class="types_of_execution.TroubleTicketsTests"/>
+        <method signature="CalendarTest.createOrganization()[pri:1, instance:types_of_execution.CalendarTest@55141def]" name="createOrganization" class="types_of_execution.CalendarTest"/>
+        <method signature="ContactsTest.createContacts()[pri:1, instance:types_of_execution.ContactsTest@47eaca72]" name="createContacts" class="types_of_execution.ContactsTest"/>
+        <method signature="DocumentsTest.createDocuments()[pri:1, instance:types_of_execution.DocumentsTest@a1153bc]" name="createDocuments" class="types_of_execution.DocumentsTest"/>
+        <method signature="LeadTest.createLead()[pri:1, instance:types_of_execution.LeadTest@7b2bbc3]" name="createLead" class="types_of_execution.LeadTest"/>
+        <method signature="OpportunitiesTest.createOpportunities()[pri:1, instance:types_of_execution.OpportunitiesTest@48f2bd5b]" name="createOpportunities" class="types_of_execution.OpportunitiesTest"/>
+        <method signature="OrganizationTest.createOrganization()[pri:1, instance:types_of_execution.OrganizationTest@692f203f]" name="createOrganization" class="types_of_execution.OrganizationTest"/>
+        <method signature="ProductsTest.createProducts()[pri:1, instance:types_of_execution.ProductsTest@4c583ecf]" name="createProducts" class="types_of_execution.ProductsTest"/>
+        <method signature="TroubleTicketsTests.createTroubleTickets()[pri:1, instance:types_of_execution.TroubleTicketsTests@1aafa419]" name="createTroubleTickets" class="types_of_execution.TroubleTicketsTests"/>
+      </group> <!-- smoke -->
+      <group name="sanity">
+        <method signature="ContactsTest.modifyContacts()[pri:2, instance:types_of_execution.ContactsTest@6c64cb25]" name="modifyContacts" class="types_of_execution.ContactsTest"/>
+        <method signature="DocumentsTest.modifyDocuments()[pri:2, instance:types_of_execution.DocumentsTest@dd8ba08]" name="modifyDocuments" class="types_of_execution.DocumentsTest"/>
+        <method signature="LeadTest.modifyLead()[pri:2, instance:types_of_execution.LeadTest@515aebb0]" name="modifyLead" class="types_of_execution.LeadTest"/>
+        <method signature="OpportunitiesTest.modifyOpportunities()[pri:2, instance:types_of_execution.OpportunitiesTest@37afeb11]" name="modifyOpportunities" class="types_of_execution.OpportunitiesTest"/>
+        <method signature="OrganizationTest.modifyOrganization()[pri:2, instance:types_of_execution.OrganizationTest@52bf72b5]" name="modifyOrganization" class="types_of_execution.OrganizationTest"/>
+        <method signature="ProductsTest.modifyProducts()[pri:2, instance:types_of_execution.ProductsTest@5b239d7d]" name="modifyProducts" class="types_of_execution.ProductsTest"/>
+        <method signature="TroubleTicketsTests.modifyTroubleTickets()[pri:2, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" name="modifyTroubleTickets" class="types_of_execution.TroubleTicketsTests"/>
+        <method signature="ContactsTest.modifyContacts()[pri:2, instance:types_of_execution.ContactsTest@7c7b252e]" name="modifyContacts" class="types_of_execution.ContactsTest"/>
+        <method signature="DocumentsTest.modifyDocuments()[pri:2, instance:types_of_execution.DocumentsTest@128d2484]" name="modifyDocuments" class="types_of_execution.DocumentsTest"/>
+        <method signature="LeadTest.modifyLead()[pri:2, instance:types_of_execution.LeadTest@459e9125]" name="modifyLead" class="types_of_execution.LeadTest"/>
+        <method signature="OpportunitiesTest.modifyOpportunities()[pri:2, instance:types_of_execution.OpportunitiesTest@6f1de4c7]" name="modifyOpportunities" class="types_of_execution.OpportunitiesTest"/>
+        <method signature="OrganizationTest.modifyOrganization()[pri:2, instance:types_of_execution.OrganizationTest@5c6648b0]" name="modifyOrganization" class="types_of_execution.OrganizationTest"/>
+        <method signature="ProductsTest.modifyProducts()[pri:2, instance:types_of_execution.ProductsTest@2a4fb17b]" name="modifyProducts" class="types_of_execution.ProductsTest"/>
+        <method signature="TroubleTicketsTests.modifyTroubleTickets()[pri:2, instance:types_of_execution.TroubleTicketsTests@7cc0cdad]" name="modifyTroubleTickets" class="types_of_execution.TroubleTicketsTests"/>
+        <method signature="ContactsTest.modifyContacts()[pri:2, instance:types_of_execution.ContactsTest@47eaca72]" name="modifyContacts" class="types_of_execution.ContactsTest"/>
+        <method signature="DocumentsTest.modifyDocuments()[pri:2, instance:types_of_execution.DocumentsTest@a1153bc]" name="modifyDocuments" class="types_of_execution.DocumentsTest"/>
+        <method signature="LeadTest.modifyLead()[pri:2, instance:types_of_execution.LeadTest@7b2bbc3]" name="modifyLead" class="types_of_execution.LeadTest"/>
+        <method signature="OpportunitiesTest.modifyOpportunities()[pri:2, instance:types_of_execution.OpportunitiesTest@48f2bd5b]" name="modifyOpportunities" class="types_of_execution.OpportunitiesTest"/>
+        <method signature="OrganizationTest.modifyOrganization()[pri:2, instance:types_of_execution.OrganizationTest@692f203f]" name="modifyOrganization" class="types_of_execution.OrganizationTest"/>
+        <method signature="ProductsTest.modifyProducts()[pri:2, instance:types_of_execution.ProductsTest@4c583ecf]" name="modifyProducts" class="types_of_execution.ProductsTest"/>
+        <method signature="TroubleTicketsTests.modifyTroubleTickets()[pri:2, instance:types_of_execution.TroubleTicketsTests@1aafa419]" name="modifyTroubleTickets" class="types_of_execution.TroubleTicketsTests"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2026-07-20T21:39:34 IST" name="Chrome Test" finished-at="2026-07-20T21:47:09 IST" duration-ms="455008">
+      <class name="types_of_execution.CalendarTest">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:types_of_execution.CalendarTest@6ae5aa72]" started-at="2026-07-20T21:42:08 IST" name="openBrowser" finished-at="2026-07-20T21:42:10 IST" duration-ms="2251" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.CalendarTest@6ae5aa72]" started-at="2026-07-20T21:42:10 IST" name="loginVtiger" finished-at="2026-07-20T21:42:17 IST" duration-ms="7127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="createOrganization()[pri:1, instance:types_of_execution.CalendarTest@6ae5aa72]" started-at="2026-07-20T21:42:17 IST" name="createOrganization" finished-at="2026-07-20T21:42:31 IST" duration-ms="14107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createOrganization -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.CalendarTest@6ae5aa72]" started-at="2026-07-20T21:42:31 IST" name="logoutVtiger" finished-at="2026-07-20T21:42:33 IST" duration-ms="2312" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:types_of_execution.CalendarTest@6ae5aa72]" started-at="2026-07-20T21:42:33 IST" name="closeBrowser" finished-at="2026-07-20T21:42:34 IST" duration-ms="653" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- types_of_execution.CalendarTest -->
+      <class name="types_of_execution.OpportunitiesTest">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:41:14 IST" name="openBrowser" finished-at="2026-07-20T21:41:17 IST" duration-ms="2327" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:41:17 IST" name="loginVtiger" finished-at="2026-07-20T21:41:23 IST" duration-ms="6456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="createOpportunities()[pri:1, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:41:23 IST" name="createOpportunities" finished-at="2026-07-20T21:41:44 IST" duration-ms="21075" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Opportunities created successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createOpportunities -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:41:44 IST" name="logoutVtiger" finished-at="2026-07-20T21:41:47 IST" duration-ms="2971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:44:32 IST" name="loginVtiger" finished-at="2026-07-20T21:44:34 IST" duration-ms="1500" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="modifyOpportunities()[pri:2, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:44:34 IST" name="modifyOpportunities" finished-at="2026-07-20T21:44:56 IST" duration-ms="21873" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Opportunities edit successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- modifyOpportunities -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:44:56 IST" name="logoutVtiger" finished-at="2026-07-20T21:44:58 IST" duration-ms="2022" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:46:06 IST" name="loginVtiger" finished-at="2026-07-20T21:46:08 IST" duration-ms="1353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="deleteOpportunities()[pri:3, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:46:08 IST" name="deleteOpportunities" finished-at="2026-07-20T21:46:20 IST" duration-ms="12254" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Opportunities deleted successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteOpportunities -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:46:20 IST" name="logoutVtiger" finished-at="2026-07-20T21:46:22 IST" duration-ms="2014" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:types_of_execution.OpportunitiesTest@37afeb11]" started-at="2026-07-20T21:46:22 IST" name="closeBrowser" finished-at="2026-07-20T21:46:22 IST" duration-ms="597" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- types_of_execution.OpportunitiesTest -->
+      <class name="types_of_execution.LeadTest">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:40:45 IST" name="openBrowser" finished-at="2026-07-20T21:40:47 IST" duration-ms="1869" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:40:47 IST" name="loginVtiger" finished-at="2026-07-20T21:40:53 IST" duration-ms="6199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="createLead()[pri:1, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:40:53 IST" name="createLead" finished-at="2026-07-20T21:41:12 IST" duration-ms="18815" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Leads created successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createLead -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:41:12 IST" name="logoutVtiger" finished-at="2026-07-20T21:41:14 IST" duration-ms="2235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:44:09 IST" name="loginVtiger" finished-at="2026-07-20T21:44:10 IST" duration-ms="1384" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="modifyLead()[pri:2, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:44:10 IST" name="modifyLead" finished-at="2026-07-20T21:44:30 IST" duration-ms="20317" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Leads Edit successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- modifyLead -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:44:30 IST" name="logoutVtiger" finished-at="2026-07-20T21:44:32 IST" duration-ms="2053" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:45:50 IST" name="loginVtiger" finished-at="2026-07-20T21:45:52 IST" duration-ms="1258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="deleteLead()[pri:3, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:45:52 IST" name="deleteLead" finished-at="2026-07-20T21:46:04 IST" duration-ms="12266" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Leads deleted successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteLead -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:46:04 IST" name="logoutVtiger" finished-at="2026-07-20T21:46:06 IST" duration-ms="1913" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:types_of_execution.LeadTest@515aebb0]" started-at="2026-07-20T21:46:06 IST" name="closeBrowser" finished-at="2026-07-20T21:46:06 IST" duration-ms="528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- types_of_execution.LeadTest -->
+      <class name="types_of_execution.ContactsTest">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:39:34 IST" name="openBrowser" finished-at="2026-07-20T21:39:39 IST" duration-ms="4424" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:39:39 IST" name="loginVtiger" finished-at="2026-07-20T21:39:56 IST" duration-ms="17207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="createContacts()[pri:1, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:39:56 IST" name="createContacts" finished-at="2026-07-20T21:39:56 IST" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createContacts -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:39:56 IST" name="logoutVtiger" finished-at="2026-07-20T21:40:10 IST" duration-ms="13552" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:43:39 IST" name="loginVtiger" finished-at="2026-07-20T21:43:40 IST" duration-ms="1275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="modifyContacts()[pri:2, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:43:40 IST" name="modifyContacts" finished-at="2026-07-20T21:43:40 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- modifyContacts -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:43:40 IST" name="logoutVtiger" finished-at="2026-07-20T21:43:50 IST" duration-ms="9532" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:45:39 IST" name="loginVtiger" finished-at="2026-07-20T21:45:41 IST" duration-ms="1249" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="deleteContacts()[pri:3, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:45:41 IST" name="deleteContacts" finished-at="2026-07-20T21:45:41 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteContacts -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:45:41 IST" name="logoutVtiger" finished-at="2026-07-20T21:45:50 IST" duration-ms="9227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:types_of_execution.ContactsTest@6c64cb25]" started-at="2026-07-20T21:45:50 IST" name="closeBrowser" finished-at="2026-07-20T21:45:50 IST" duration-ms="420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- types_of_execution.ContactsTest -->
+      <class name="types_of_execution.TroubleTicketsTests">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:43:05 IST" name="openBrowser" finished-at="2026-07-20T21:43:08 IST" duration-ms="2518" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:43:08 IST" name="loginVtiger" finished-at="2026-07-20T21:43:14 IST" duration-ms="6511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="createTroubleTickets()[pri:1, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:43:14 IST" name="createTroubleTickets" finished-at="2026-07-20T21:43:36 IST" duration-ms="22279" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Tickets created successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createTroubleTickets -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:43:36 IST" name="logoutVtiger" finished-at="2026-07-20T21:43:39 IST" duration-ms="2317" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:45:17 IST" name="loginVtiger" finished-at="2026-07-20T21:45:22 IST" duration-ms="5089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="modifyTroubleTickets()[pri:2, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:45:22 IST" name="modifyTroubleTickets" finished-at="2026-07-20T21:45:37 IST" duration-ms="15029" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Tickets Edited successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- modifyTroubleTickets -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:45:37 IST" name="logoutVtiger" finished-at="2026-07-20T21:45:39 IST" duration-ms="1964" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:46:54 IST" name="loginVtiger" finished-at="2026-07-20T21:46:58 IST" duration-ms="4339" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="deleteTroubleTickets()[pri:3, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:46:58 IST" name="deleteTroubleTickets" finished-at="2026-07-20T21:47:07 IST" duration-ms="8732" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Tickets deleted successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteTroubleTickets -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:47:07 IST" name="logoutVtiger" finished-at="2026-07-20T21:47:09 IST" duration-ms="1818" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:types_of_execution.TroubleTicketsTests@245b4bdc]" started-at="2026-07-20T21:47:09 IST" name="closeBrowser" finished-at="2026-07-20T21:47:09 IST" duration-ms="411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- types_of_execution.TroubleTicketsTests -->
+      <class name="types_of_execution.ProductsTest">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:42:34 IST" name="openBrowser" finished-at="2026-07-20T21:42:35 IST" duration-ms="1491" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:42:35 IST" name="loginVtiger" finished-at="2026-07-20T21:42:41 IST" duration-ms="6001" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="createProducts()[pri:1, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:42:41 IST" name="createProducts" finished-at="2026-07-20T21:43:03 IST" duration-ms="21310" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Products created successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createProducts -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:43:03 IST" name="logoutVtiger" finished-at="2026-07-20T21:43:05 IST" duration-ms="2241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:44:58 IST" name="loginVtiger" finished-at="2026-07-20T21:44:59 IST" duration-ms="1296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="modifyProducts()[pri:2, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:44:59 IST" name="modifyProducts" finished-at="2026-07-20T21:45:15 IST" duration-ms="15941" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Products edit successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- modifyProducts -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:45:15 IST" name="logoutVtiger" finished-at="2026-07-20T21:45:17 IST" duration-ms="2181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:46:39 IST" name="loginVtiger" finished-at="2026-07-20T21:46:43 IST" duration-ms="4369" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="deleteProducts()[pri:3, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:46:43 IST" name="deleteProducts" finished-at="2026-07-20T21:46:52 IST" duration-ms="8806" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Products deleted successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteProducts -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:46:52 IST" name="logoutVtiger" finished-at="2026-07-20T21:46:54 IST" duration-ms="1864" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:types_of_execution.ProductsTest@5b239d7d]" started-at="2026-07-20T21:46:54 IST" name="closeBrowser" finished-at="2026-07-20T21:46:54 IST" duration-ms="493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- types_of_execution.ProductsTest -->
+      <class name="types_of_execution.OrganizationTest">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:41:47 IST" name="openBrowser" finished-at="2026-07-20T21:41:49 IST" duration-ms="1966" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:41:49 IST" name="loginVtiger" finished-at="2026-07-20T21:41:52 IST" duration-ms="2377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="createOrganization()[pri:1, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:41:52 IST" name="createOrganization" finished-at="2026-07-20T21:42:07 IST" duration-ms="15796" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Organization created successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createOrganization -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:42:07 IST" name="logoutVtiger" finished-at="2026-07-20T21:42:08 IST" duration-ms="50" status="FAIL">
+          <exception class="org.openqa.selenium.UnhandledAlertException">
+            <message>
+              <![CDATA[unexpected alert open: {Alert text : Organization Name Already Exists!}
+  (Session info: chrome=150.0.7871.102): Organization Name Already Exists!
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f2ec4ec6db78e5e4ef56077fbd57d47d, findElement {value=//img[@src='themes/softed/images/user.PNG'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.102, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55492}, goog:processID: 22324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55492/devtoo..., se:cdpVersion: 150.0.7871.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2ec4ec6db78e5e4ef56077fbd57d47d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Organization Name Already Exists!}
+  (Session info: chrome=150.0.7871.102): Organization Name Already Exists!
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f2ec4ec6db78e5e4ef56077fbd57d47d, findElement {value=//img[@src='themes/softed/images/user.PNG'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.102, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55492}, goog:processID: 22324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55492/devtoo..., se:cdpVersion: 150.0.7871.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2ec4ec6db78e5e4ef56077fbd57d47d
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:140)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+at Base_Utility.BaseClass1.logoutVtiger(BaseClass1.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:846)
+at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:815)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:791)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.UnhandledAlertException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:44:58 IST" name="loginVtiger" finished-at="2026-07-20T21:44:58 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="modifyOrganization()[pri:2, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:44:58 IST" name="modifyOrganization" finished-at="2026-07-20T21:44:58 IST" duration-ms="1" status="SKIP">
+          <exception class="org.openqa.selenium.UnhandledAlertException">
+            <message>
+              <![CDATA[unexpected alert open: {Alert text : Organization Name Already Exists!}
+  (Session info: chrome=150.0.7871.102): Organization Name Already Exists!
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f2ec4ec6db78e5e4ef56077fbd57d47d, findElement {value=//img[@src='themes/softed/images/user.PNG'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.102, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55492}, goog:processID: 22324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55492/devtoo..., se:cdpVersion: 150.0.7871.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2ec4ec6db78e5e4ef56077fbd57d47d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Organization Name Already Exists!}
+  (Session info: chrome=150.0.7871.102): Organization Name Already Exists!
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f2ec4ec6db78e5e4ef56077fbd57d47d, findElement {value=//img[@src='themes/softed/images/user.PNG'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.102, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55492}, goog:processID: 22324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55492/devtoo..., se:cdpVersion: 150.0.7871.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2ec4ec6db78e5e4ef56077fbd57d47d
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:140)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+at Base_Utility.BaseClass1.logoutVtiger(BaseClass1.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:846)
+at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:815)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:791)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.UnhandledAlertException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- modifyOrganization -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:44:58 IST" name="logoutVtiger" finished-at="2026-07-20T21:44:58 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:46:22 IST" name="loginVtiger" finished-at="2026-07-20T21:46:22 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="deleteOrganization()[pri:3, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:46:22 IST" name="deleteOrganization" finished-at="2026-07-20T21:46:22 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.UnhandledAlertException">
+            <message>
+              <![CDATA[unexpected alert open: {Alert text : Organization Name Already Exists!}
+  (Session info: chrome=150.0.7871.102): Organization Name Already Exists!
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f2ec4ec6db78e5e4ef56077fbd57d47d, findElement {value=//img[@src='themes/softed/images/user.PNG'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.102, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55492}, goog:processID: 22324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55492/devtoo..., se:cdpVersion: 150.0.7871.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2ec4ec6db78e5e4ef56077fbd57d47d]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.UnhandledAlertException: unexpected alert open: {Alert text : Organization Name Already Exists!}
+  (Session info: chrome=150.0.7871.102): Organization Name Already Exists!
+Build info: version: '4.40.0', revision: 'b3333f1'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '25.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f2ec4ec6db78e5e4ef56077fbd57d47d, findElement {value=//img[@src='themes/softed/images/user.PNG'], using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.102, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\PC\AppData\Local\T...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55492}, goog:processID: 22324, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55492/devtoo..., se:cdpVersion: 150.0.7871.102, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f2ec4ec6db78e5e4ef56077fbd57d47d
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:140)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:49)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:223)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:601)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:166)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:60)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:424)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:418)
+at Base_Utility.BaseClass1.logoutVtiger(BaseClass1.java:59)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:846)
+at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:815)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:791)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+at java.base/java.lang.Thread.run(Thread.java:1474)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.UnhandledAlertException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteOrganization -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:46:22 IST" name="logoutVtiger" finished-at="2026-07-20T21:46:22 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:types_of_execution.OrganizationTest@52bf72b5]" started-at="2026-07-20T21:46:22 IST" name="closeBrowser" finished-at="2026-07-20T21:46:22 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- types_of_execution.OrganizationTest -->
+      <class name="types_of_execution.DocumentsTest">
+        <test-method is-config="true" signature="openBrowser(java.lang.String)[pri:0, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:40:10 IST" name="openBrowser" finished-at="2026-07-20T21:40:12 IST" duration-ms="2412" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:40:12 IST" name="loginVtiger" finished-at="2026-07-20T21:40:16 IST" duration-ms="3583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="createDocuments()[pri:1, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:40:16 IST" name="createDocuments" finished-at="2026-07-20T21:40:40 IST" duration-ms="24774" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Documents created successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- createDocuments -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:40:40 IST" name="logoutVtiger" finished-at="2026-07-20T21:40:45 IST" duration-ms="4869" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:43:50 IST" name="loginVtiger" finished-at="2026-07-20T21:43:54 IST" duration-ms="4819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="modifyDocuments()[pri:2, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:43:54 IST" name="modifyDocuments" finished-at="2026-07-20T21:44:06 IST" duration-ms="11896" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Documents edit successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- modifyDocuments -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:44:06 IST" name="logoutVtiger" finished-at="2026-07-20T21:44:09 IST" duration-ms="2433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="loginVtiger()[pri:0, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:46:22 IST" name="loginVtiger" finished-at="2026-07-20T21:46:27 IST" duration-ms="4256" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginVtiger -->
+        <test-method signature="deleteOrganization()[pri:3, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:46:27 IST" name="deleteOrganization" finished-at="2026-07-20T21:46:36 IST" duration-ms="9291" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Documents deleted successfully]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- deleteOrganization -->
+        <test-method is-config="true" signature="logoutVtiger()[pri:0, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:46:36 IST" name="logoutVtiger" finished-at="2026-07-20T21:46:38 IST" duration-ms="1949" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutVtiger -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:types_of_execution.DocumentsTest@dd8ba08]" started-at="2026-07-20T21:46:38 IST" name="closeBrowser" finished-at="2026-07-20T21:46:39 IST" duration-ms="546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- types_of_execution.DocumentsTest -->
+    </test> <!-- Chrome Test -->
+  </suite> <!-- CrossBrowserSuite -->
+</testng-results>

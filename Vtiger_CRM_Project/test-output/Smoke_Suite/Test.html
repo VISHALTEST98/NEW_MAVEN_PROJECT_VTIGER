@@ -1,0 +1,337 @@
+<html>
+<head>
+<title>TestNG:  Test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>22/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Jul 20 19:03:17 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>564 seconds (564704 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='ContactsTests.ContactsTest.createContacts()'><b>createContacts</b><br>Test class: ContactsTests.ContactsTest<br/>
+<a href="#Output-33532604" onClick='toggleBox("Output-33532604", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-33532604" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-33532604">
+Contacts created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>19</td>
+<td>ContactsTests.ContactsTest@7f3b84b8</td></tr>
+<tr>
+<td title='OpportunitiestTests.OpportunitiesTest.modifyOpportunities()'><b>modifyOpportunities</b><br>Test class: OpportunitiestTests.OpportunitiesTest<br/>
+<a href="#Output-1421578559" onClick='toggleBox("Output-1421578559", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1421578559" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1421578559">
+Opportunities edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>18</td>
+<td>OpportunitiestTests.OpportunitiesTest@36902638</td></tr>
+<tr>
+<td title='ProductsTests.ProductsTest.modifyProducts()'><b>modifyProducts</b><br>Test class: ProductsTests.ProductsTest<br/>
+<a href="#Output-2134450205" onClick='toggleBox("Output-2134450205", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2134450205" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2134450205">
+Products edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>28</td>
+<td>ProductsTests.ProductsTest@57a3af25</td></tr>
+<tr>
+<td title='TroubleTicketsTests.TroubleTicketsTests.modifyTroubleTickets()'><b>modifyTroubleTickets</b><br>Test class: TroubleTicketsTests.TroubleTicketsTests<br/>
+<a href="#Output-958109343" onClick='toggleBox("Output-958109343", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-958109343" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-958109343">
+Tickets Edited successfully<br/>
+</div>
+</td>
+<td></td>
+<td>20</td>
+<td>TroubleTicketsTests.TroubleTicketsTests@3febb011</td></tr>
+<tr>
+<td title='OpportunitiestTests.OpportunitiesTest.deleteOpportunities()'><b>deleteOpportunities</b><br>Test class: OpportunitiestTests.OpportunitiesTest<br/>
+<a href="#Output-1831929141" onClick='toggleBox("Output-1831929141", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1831929141" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1831929141">
+Opportunities deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>8</td>
+<td>OpportunitiestTests.OpportunitiesTest@36902638</td></tr>
+<tr>
+<td title='DocumentsTests.DocumentsTest.createDocuments()'><b>createDocuments</b><br>Test class: DocumentsTests.DocumentsTest<br/>
+<a href="#Output-1345551956" onClick='toggleBox("Output-1345551956", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1345551956" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1345551956">
+Documents created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>21</td>
+<td>DocumentsTests.DocumentsTest@158d2680</td></tr>
+<tr>
+<td title='TroubleTicketsTests.TroubleTicketsTests.createTroubleTickets()'><b>createTroubleTickets</b><br>Test class: TroubleTicketsTests.TroubleTicketsTests<br/>
+<a href="#Output-780617550" onClick='toggleBox("Output-780617550", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-780617550" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-780617550">
+Tickets created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>17</td>
+<td>TroubleTicketsTests.TroubleTicketsTests@3febb011</td></tr>
+<tr>
+<td title='OrganizationTests.OrganizationTest.modifyOrganization()'><b>modifyOrganization</b><br>Test class: OrganizationTests.OrganizationTest<br/>
+<a href="#Output-1555109274" onClick='toggleBox("Output-1555109274", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1555109274" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1555109274">
+Organization edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>15</td>
+<td>OrganizationTests.OrganizationTest@77847718</td></tr>
+<tr>
+<td title='ContactsTests.ContactsTest.deleteContacts()'><b>deleteContacts</b><br>Test class: ContactsTests.ContactsTest<br/>
+<a href="#Output-2026496196" onClick='toggleBox("Output-2026496196", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-2026496196" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-2026496196">
+Contacts delete successfully<br/>
+</div>
+</td>
+<td></td>
+<td>13</td>
+<td>ContactsTests.ContactsTest@7f3b84b8</td></tr>
+<tr>
+<td title='OrganizationTests.OrganizationTest.deleteOrganization()'><b>deleteOrganization</b><br>Test class: OrganizationTests.OrganizationTest<br/>
+<a href="#Output-222430799" onClick='toggleBox("Output-222430799", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-222430799" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-222430799">
+Organization deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>11</td>
+<td>OrganizationTests.OrganizationTest@77847718</td></tr>
+<tr>
+<td title='CalendarTests.CalendarTest.createOrganization()'><b>createOrganization</b><br>Test class: CalendarTests.CalendarTest</td>
+<td></td>
+<td>13</td>
+<td>CalendarTests.CalendarTest@10e31a9a</td></tr>
+<tr>
+<td title='OpportunitiestTests.OpportunitiesTest.createOpportunities()'><b>createOpportunities</b><br>Test class: OpportunitiestTests.OpportunitiesTest<br/>
+<a href="#Output-971552441" onClick='toggleBox("Output-971552441", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-971552441" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-971552441">
+Opportunities created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>23</td>
+<td>OpportunitiestTests.OpportunitiesTest@36902638</td></tr>
+<tr>
+<td title='OrganizationTests.OrganizationTest.createOrganization()'><b>createOrganization</b><br>Test class: OrganizationTests.OrganizationTest<br/>
+<a href="#Output-606811001" onClick='toggleBox("Output-606811001", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-606811001" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-606811001">
+Organization created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>14</td>
+<td>OrganizationTests.OrganizationTest@77847718</td></tr>
+<tr>
+<td title='LeadTests.LeadTest.modifyLead()'><b>modifyLead</b><br>Test class: LeadTests.LeadTest<br/>
+<a href="#Output-1199400879" onClick='toggleBox("Output-1199400879", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1199400879" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1199400879">
+Leads Edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>20</td>
+<td>LeadTests.LeadTest@131774fe</td></tr>
+<tr>
+<td title='TroubleTicketsTests.TroubleTicketsTests.deleteTroubleTickets()'><b>deleteTroubleTickets</b><br>Test class: TroubleTicketsTests.TroubleTicketsTests<br/>
+<a href="#Output-523067071" onClick='toggleBox("Output-523067071", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-523067071" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-523067071">
+Tickets deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>15</td>
+<td>TroubleTicketsTests.TroubleTicketsTests@3febb011</td></tr>
+<tr>
+<td title='LeadTests.LeadTest.deleteLead()'><b>deleteLead</b><br>Test class: LeadTests.LeadTest<br/>
+<a href="#Output-1096498382" onClick='toggleBox("Output-1096498382", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1096498382" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1096498382">
+Leads deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>10</td>
+<td>LeadTests.LeadTest@131774fe</td></tr>
+<tr>
+<td title='ProductsTests.ProductsTest.deleteProducts()'><b>deleteProducts</b><br>Test class: ProductsTests.ProductsTest<br/>
+<a href="#Output-120636711" onClick='toggleBox("Output-120636711", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-120636711" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-120636711">
+Products deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>8</td>
+<td>ProductsTests.ProductsTest@57a3af25</td></tr>
+<tr>
+<td title='DocumentsTests.DocumentsTest.deleteOrganization()'><b>deleteOrganization</b><br>Test class: DocumentsTests.DocumentsTest<br/>
+<a href="#Output-608966164" onClick='toggleBox("Output-608966164", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-608966164" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-608966164">
+Documents deleted successfully<br/>
+</div>
+</td>
+<td></td>
+<td>15</td>
+<td>DocumentsTests.DocumentsTest@158d2680</td></tr>
+<tr>
+<td title='LeadTests.LeadTest.createLead()'><b>createLead</b><br>Test class: LeadTests.LeadTest<br/>
+<a href="#Output-1520275076" onClick='toggleBox("Output-1520275076", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1520275076" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1520275076">
+Leads created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>24</td>
+<td>LeadTests.LeadTest@131774fe</td></tr>
+<tr>
+<td title='ContactsTests.ContactsTest.modifyContacts()'><b>modifyContacts</b><br>Test class: ContactsTests.ContactsTest<br/>
+<a href="#Output-997224169" onClick='toggleBox("Output-997224169", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-997224169" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-997224169">
+Contacts edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>16</td>
+<td>ContactsTests.ContactsTest@7f3b84b8</td></tr>
+<tr>
+<td title='ProductsTests.ProductsTest.createProducts()'><b>createProducts</b><br>Test class: ProductsTests.ProductsTest<br/>
+<a href="#Output-1983641031" onClick='toggleBox("Output-1983641031", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-1983641031" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-1983641031">
+Products created successfully<br/>
+</div>
+</td>
+<td></td>
+<td>21</td>
+<td>ProductsTests.ProductsTest@57a3af25</td></tr>
+<tr>
+<td title='DocumentsTests.DocumentsTest.modifyDocuments()'><b>modifyDocuments</b><br>Test class: DocumentsTests.DocumentsTest<br/>
+<a href="#Output-721733754" onClick='toggleBox("Output-721733754", this, "Show output", "Hide output");'>Show output</a>
+
+<a href="#Output-721733754" onClick="toggleAllBoxes();">Show all outputs</a>
+<div class='log' id="Output-721733754">
+Documents edit successfully<br/>
+</div>
+</td>
+<td></td>
+<td>16</td>
+<td>DocumentsTests.DocumentsTest@158d2680</td></tr>
+</table><p>
+</body>
+</html>
